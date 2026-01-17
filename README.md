@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StockAI Investment Web App
 
-## Getting Started
+A comprehensive Next.js investment platform with real-time stock data, TradingView charts, news sentiment analysis, technical indicators, and AI-powered insights.
 
-First, run the development server:
+## 🚀 Quick Start
 
-```bash
+### 1. Install Dependencies
+\`\`\`bash
+npm install
+\`\`\`
+
+### 2. Configure API Keys
+
+Create a `.env.local` file in the project root:
+
+\`\`\`bash
+cp env.example .env.local
+\`\`\`
+
+Then add your API keys:
+
+\`\`\`env
+NEXT_PUBLIC_FINNHUB_API_KEY=your_finnhub_api_key_here
+NEXT_PUBLIC_NEWS_API_KEY=your_news_api_key_here
+\`\`\`
+
+**Get your free API keys:**
+- **Finnhub**: [https://finnhub.io/](https://finnhub.io/) (Required)
+- **NewsAPI**: [https://newsapi.org/](https://newsapi.org/) (Optional)
+
+### 3. Run Development Server
+
+\`\`\`bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+\`\`\`
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 4. Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+\`\`\`bash
+npm run build
+npm start
+\`\`\`
 
-## Learn More
+## ✨ Features
 
-To learn more about Next.js, take a look at the following resources:
+- 📊 **Real-Time Stock Data** - Live prices and company information
+- 📈 **TradingView Charts** - Interactive charts with technical analysis
+- 📰 **News & Sentiment** - Latest news with AI-powered sentiment analysis
+- 🎯 **Technical Indicators** - RSI, MACD, Moving Averages
+- 🤖 **AI Insights** - Automated recommendations and risk analysis
+- ⭐ **Watchlist** - Save and track your favorite stocks
+- 🔍 **Smart Search** - Autocomplete stock search
+- 📱 **Responsive Design** - Works on mobile, tablet, and desktop
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠 Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Framework**: Next.js 16 with App Router
+- **Styling**: Tailwind CSS v3
+- **Language**: TypeScript
+- **APIs**: Finnhub (stock data), NewsAPI (news)
+- **Charts**: TradingView Widget
 
-## Deploy on Vercel
+## 📖 Usage
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Search for a stock** using the search bar (e.g., AAPL, TSLA, GOOGL)
+2. **View real-time data**, charts, and news on the stock detail page
+3. **Analyze** technical indicators and AI insights
+4. **Add to watchlist** to track your favorite stocks
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ⚠️ Disclaimer
+
+This application is for informational purposes only and should not be considered as financial advice. Always conduct your own research and consult with a qualified financial advisor before making investment decisions.
+
+## 📝 License
+
+This project is for personal use.
